@@ -11,9 +11,17 @@ An AI-Based Framework for Detecting Fake Job Advertisements on Instagram
 ## Team Members
 - [Priyadharshika S B](https://github.com/priyadharshika0207)
 
-## Background 
+## Background
+The way people search for jobs has changed significantly over the past few years. Along with dedicated job portals, social media platforms have become an important medium for recruiters to advertise employment opportunities and interact with potential candidates. Among these platforms, Instagram has gained popularity because of its wide user base and the ease with which job-related content can be shared.
+
+As the number of recruitment pages on Instagram continues to grow, so does the number of fraudulent accounts that misuse the platform. These fake recruiters often imitate legitimate companies, publish convincing job advertisements, and attract applicants with promises of high salaries or easy hiring processes. In many cases, they collect personal information, request payments, or disappear after gaining the trust of job seekers. Such incidents not only affect individuals financially but also reduce confidence in online recruitment.
+
+Although several research studies have proposed machine learning techniques to detect fake job postings, most of them focus on analysing job advertisements collected from online job portals. Comparatively little attention has been given to identifying fraudulent recruitment accounts on Instagram, where account behaviour and profile characteristics are equally important. Features such as follower patterns, posting activity, profile information, engagement levels, and content consistency can provide valuable clues about the authenticity of a recruitment account.
+
+The FAKE project is based on the idea that analysing these characteristics can help identify suspicious recruitment accounts more effectively. By studying the behavioural patterns and profile features of job-related Instagram accounts, the project aims to develop a machine learning based solution that assists users in recognising fraudulent recruiters and promotes a safer online job search experience.
 
 ## Problem Statement
+The rapid growth of fake job accounts on Instagram has led to a significant increase in online employment scams targeting students and job seekers. Fraudulent pages often use attractive salary claims, misleading biographies, suspicious website links, and free email contacts to appear legitimate. As a result, job seekers struggle to verify the authenticity of such accounts, increasing their exposure to financial scams and identity misuse. Existing detection methods primarily rely on manual verification or basic keyword filtering, which are often ineffective against evolving fraud techniques. Therefore, there is a need for an intelligent and automated system that can accurately identify fake job postings and suspicious recruitment accounts by analyzing textual content, profile characteristics, and behavioural patterns, enabling job seekers to make safer and more informed decisions.
 
 
 ## Acknowledgement
@@ -26,7 +34,7 @@ This project is also part of FAKE – Fake Account Knowledge Explorer, an ongoin
 ## SDG Alignment 
 
 ## References
-[Click Here](docs/References.md) to view the References.
+[Click Here](https://drive.google.com/drive/folders/1jN2-aTZmPsZVRhkwEdDF3CcEgKfA01cX?usp=drive_link) to view the References.
 
 ## Publications 
 TBD
