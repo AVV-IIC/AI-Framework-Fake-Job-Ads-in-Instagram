@@ -21,6 +21,8 @@ This project has been developed under the **Institution's Innovation Council (II
 
 We gratefully acknowledge **Dr. Prashant R. Nair**, **President – Institution's Innovation Council (IIC)**, for his continued support and encouragement, and **Mr. Ramaguru Radhakrishnan**, **Convener – Institution's Innovation Council (IIC)**, for initiating the IIC R&D Student Projects initiative and providing students with opportunities to engage in research, open-source development, and interdisciplinary collaboration.
 
+This project is also part of FAKE – Fake Account Knowledge Explorer, an ongoing research initiative of the [Ramaguru Radhakrishnan Research Lab (R³ Lab)](https://www.researchgate.net/lab/Ramaguru-Radhakrishnan-Research-Lab-R-Lab-Ramaguru-Radhakrishnan). The FAKE research initiative focuses on advancing intelligent techniques for fake account detection, social media intelligence, digital identity analysis, online fraud detection, and trustworthy Artificial Intelligence through the development of open-source tools, datasets, and research-driven software solutions.
+
 ## SDG Alignment 
 
 ## References
