@@ -32,6 +32,13 @@ We gratefully acknowledge **Dr. Prashant R. Nair**, **President – Institution'
 This project is also part of FAKE – Fake Account Knowledge Explorer, an ongoing research initiative of the [Ramaguru Radhakrishnan Research Lab (R³ Lab)](https://www.researchgate.net/lab/Ramaguru-Radhakrishnan-Research-Lab-R-Lab-Ramaguru-Radhakrishnan). The FAKE research initiative focuses on advancing intelligent techniques for fake account detection, social media intelligence, digital identity analysis, online fraud detection, and trustworthy Artificial Intelligence through the development of open-source tools, datasets, and research-driven software solutions.
 
 ## SDG Alignment 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ramagururadhakrishnan/UN-SDG/refs/heads/main/Assets/G8.png" alt="SDG 8" width="120">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/ramagururadhakrishnan/UN-SDG/refs/heads/main/Assets/G16.png" alt="SDG 16" width="120">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/ramagururadhakrishnan/UN-SDG/refs/heads/main/Assets/G9.png" alt="SDG 9" width="120">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/ramagururadhakrishnan/UN-SDG/refs/heads/main/Assets/G4.png" alt="SDG 4" width="120">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/ramagururadhakrishnan/UN-SDG/refs/heads/main/Assets/G12.png" alt="SDG 12" width="120">
+</p>
 
 ## References
 [Click Here](https://drive.google.com/drive/folders/1jN2-aTZmPsZVRhkwEdDF3CcEgKfA01cX?usp=drive_link) to view the References.
