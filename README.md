@@ -1,15 +1,14 @@
 # An AI-Based Framework for Detecting Fake Job Advertisements on Instagram
-![](https://img.shields.io/badge/-IIC8.0-gold) ![](https://img.shields.io/badge/-R&D--Cell-gold) <br/>
+![](https://img.shields.io/badge/-IIC8.0-gold) ![](https://img.shields.io/badge/-IIC9.0-gold) ![](https://img.shields.io/badge/-R&D--Cell-gold) ![](https://img.shields.io/badge/SFT-Cyber_Security_and_Digital_Safety-gold)  <br/>
 ![](https://img.shields.io/badge/Team-ThinkSecure-purple) ![](https://img.shields.io/badge/Team_ID-STF03%232603-purple) <br/>
 ![](https://img.shields.io/badge/Focus-AI-blue) ![](https://img.shields.io/badge/Focus-Fake_Job_Ads-blue) <br/>
-![](https://img.shields.io/badge/Platform-Instagram-brown)
+![](https://img.shields.io/badge/Platform-Instagram-brown) <br/> 
+![](https://img.shields.io/badge/Start_Date-Feb_2026-green) ![](https://img.shields.io/badge/Planned_Completion_Date-Apr_2027-darkgreen) <br/> 
+![](https://img.shields.io/badge/Track-Research-brown) 
 
-An AI-Based Framework for Detecting Fake Job Advertisements on Instagram
-
-## Mentor
-- [Ramaguru Radhakrishnan](https://github.com/ramagururadhakrishnan)
-## Team Members
-- [Priyadharshika S B](https://github.com/priyadharshika0207)
+| Team Number | Team Name |  Team Members |  Mentor  | Problem Statement (PS) Source | Inspired From | 
+|:-----------:|:---------:|:-------------|:--------:|:-------------:|:-------------:|
+| SFT03#2603  | ThinkSecure | [Priyadharshika S B](https://github.com/priyadharshika0207) | [Mr. Ramaguru Radhakrishnan](https://github.com/ramagururadhakrishnan) | [Mr. Ramaguru Radhakrishnan](https://github.com/ramagururadhakrishnan)  | Ramaguru Radhakrishnan's Research (R<sup>3</sup>) Lab |
 
 ## Background
 The way people search for jobs has changed a lot in recent years. Along with official job sites, social media platforms have become an essential and comfortable way for recruiters to share job openings and connect with candidates. Among these platforms, Instagram has gained our attention due to its large user base and the ease of sharing job-related content with less API restrictions.  
@@ -22,13 +21,6 @@ The FAKE project operates on the idea that analyzing these traits can help ident
 
 ## Problem Statement  
 The rapid rise of fake job accounts on Instagram has led to a significant increase in online job scams targeting students and job seekers. Fraudulent pages often use appealing salary claims, misleading bios, suspicious website links, and free email addresses to seem legitimate. As a result, job seekers have a hard time verifying these accounts, which increases their risk of financial scams and identity theft. Current detection methods mainly rely on manual checks or basic keyword filters, which often fall short against evolving fraud tactics. Therefore, there is a need for an intelligent, automated system that can effectively identify fake job postings and suspicious recruitment accounts by analyzing text content, profile details, and behavior patterns. This would help job seekers make safer and more informed decisions.
-
-## Acknowledgement
-This project has been developed under the **Institution's Innovation Council (IIC) R&D Cell** initiative at **Amrita Vishwa Vidyapeetham**. We sincerely thank the **Institution's Innovation Council (IIC)** and the **IIC R&D Cell** for creating a platform that promotes innovation, multidisciplinary research, collaborative learning, and student-driven technology development.
-
-We gratefully acknowledge **Dr. Prashant R. Nair**, **President – Institution's Innovation Council (IIC)**, for his continued support and encouragement, and **Mr. Ramaguru Radhakrishnan**, **Convener – Institution's Innovation Council (IIC)**, for initiating the IIC R&D Student Projects initiative and providing students with opportunities to engage in research, open-source development, and interdisciplinary collaboration.
-
-This project is also part of FAKE – Fake Account Knowledge Explorer, an ongoing research initiative of the [Ramaguru Radhakrishnan Research Lab (R³ Lab)](https://www.researchgate.net/lab/Ramaguru-Radhakrishnan-Research-Lab-R-Lab-Ramaguru-Radhakrishnan). The FAKE research initiative focuses on advancing intelligent techniques for fake account detection, social media intelligence, digital identity analysis, online fraud detection, and trustworthy Artificial Intelligence through the development of open-source tools, datasets, and research-driven software solutions.
 
 ## SDG Alignment 
 <p align="center">
@@ -44,3 +36,10 @@ This project is also part of FAKE – Fake Account Knowledge Explorer, an ongoin
 
 ## Publications 
 TBD
+
+## Acknowledgement
+This project has been developed under the **Institution's Innovation Council (IIC) R&D Cell** initiative at **Amrita Vishwa Vidyapeetham**. We sincerely thank the **Institution's Innovation Council (IIC)** and the **IIC R&D Cell** for creating a platform that promotes innovation, multidisciplinary research, collaborative learning, and student-driven technology development.
+
+We gratefully acknowledge **Dr. Prashant R. Nair**, **President – Institution's Innovation Council (IIC)**, for his continued support and encouragement, and **Mr. Ramaguru Radhakrishnan**, **Convener – Institution's Innovation Council (IIC)**, for initiating the IIC R&D Student Projects initiative and providing students with opportunities to engage in research, open-source development, and interdisciplinary collaboration.
+
+This project is also part of FAKE – Fake Account Knowledge Explorer, an ongoing research initiative of the [Ramaguru Radhakrishnan Research Lab (R³ Lab)](https://www.researchgate.net/lab/Ramaguru-Radhakrishnan-Research-Lab-R-Lab-Ramaguru-Radhakrishnan). The FAKE research initiative focuses on advancing intelligent techniques for fake account detection, social media intelligence, digital identity analysis, online fraud detection, and trustworthy Artificial Intelligence through the development of open-source tools, datasets, and research-driven software solutions.
